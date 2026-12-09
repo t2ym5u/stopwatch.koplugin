@@ -75,6 +75,8 @@ Les minuteurs continuent quand vous fermez cet écran, même pendant la lecture,
 Les temps viennent de l'horloge de la liseuse, pas d'un décompte des secondes : ils restent justes même si l'écran n'a pas été regardé depuis longtemps.]]
 
 local StopwatchScreen = ScreenBase:extend{
+    -- Nothing here follows the shared Display setting: no "Display" entry.
+    display_menu = false,
     vertical_align = "top",
 }
 
